@@ -11,7 +11,7 @@ Working on:
 
 ##### [tilgovi](/tilgovi)
 Working on:
-* (/tilgovi/dom-text-walker) POSIX lseek(2) for DOM text nodes
+* [DOM Text Walker](/tilgovi/dom-text-walker) POSIX lseek(2) for DOM text nodes
 
 ##### [uskudarli](/uskudarli) (aka Suzan Uskudarli, aka suskudarli)
 Working on:
