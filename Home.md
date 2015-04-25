@@ -17,4 +17,8 @@ Working on:
 Working on:
 * semantic annotation with eguder 
 
+#### [csillag](/csillag)
+Working on:
+* Search sharing in Hypothesis (see specs [here](https://docs.google.com/a/hypothes.is/document/d/1RhiT-EgNK_pINALgD0Lv9rpWTSplz-oz_O-Almg2nHQ/edit?usp=sharing))
+
 ## Other stuff
