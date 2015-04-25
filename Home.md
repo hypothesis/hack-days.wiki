@@ -5,4 +5,8 @@ Working on:
 * Running the Hack Days
 * LDP on CouchDB
 
+##### [onurgu](/onurgu) (aka Onur Gungor, aka tessierashpool)
+Working on:
+* implementing a custom Store plugin which uses PouchDB as backend for AnnotatorJS v1.2.x branch.
+
 ## Other stuff
